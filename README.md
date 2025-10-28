@@ -22,3 +22,5 @@ Logo em seguida, escolha o IP da sua maquina ( Recomendado apenas pressionar o E
 Coloque o URL do site que deseja usar. (Utilizei o http://www.instagram.com)
 
 Já no navegador, insira o IP escolhido anteriormente, e pronto. Qualquer dado inserido na pagina falsa sera enviado para o terminal do Atacante.
+
+OBS: Caso não consiga acessar a imagem pelo diretorio, segue o link de acesso ( https://imgur.com/a/DcdoHP9 )
